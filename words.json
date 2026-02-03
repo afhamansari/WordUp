@@ -1,0 +1,64 @@
+{
+  "categories": [
+    {
+      "name": "Philosophy",
+      "words": [
+        { "urdu": "وجود", "transliteration": "Wujood", "translation": "Existence" },
+        { "urdu": "حقیقت", "transliteration": "Haqeeqat", "translation": "Reality" },
+        { "urdu": "عقل", "transliteration": "Aqal", "translation": "Intellect" },
+        { "urdu": "ادراک", "transliteration": "Idraak", "translation": "Perception" },
+        { "urdu": "مابعد الطبیعات", "transliteration": "Ma'baad-at-Tabee'aat", "translation": "Metaphysics" }
+      ]
+    },
+    {
+      "name": "Science",
+      "words": [
+        { "urdu": "تجزیہ", "transliteration": "Tajziya", "translation": "Analysis" },
+        { "urdu": "نظریہ", "transliteration": "Nazriya", "translation": "Theory" },
+        { "urdu": "تحقیق", "transliteration": "Tehqiqat", "translation": "Research" },
+        { "urdu": "مشاہدہ", "transliteration": "Mushahida", "translation": "Observation" },
+        { "urdu": "کیمیائی", "transliteration": "Keemiyai", "translation": "Chemical" }
+      ]
+    },
+    {
+      "name": "Literature",
+      "words": [
+        { "urdu": "تشبیہ", "transliteration": "Tashbeeh", "translation": "Simile" },
+        { "urdu": "استعارہ", "transliteration": "Isti'arah", "translation": "Metaphor" },
+        { "urdu": "مبالغہ", "transliteration": "Mubaligha", "translation": "Hyperbole" },
+        { "urdu": "تناص", "transliteration": "Tanas", "translation": "Intertextuality" },
+        { "urdu": "بیان", "transliteration": "Bayan", "translation": "Expression" }
+      ]
+    },
+    {
+      "name": "Law & Politics",
+      "words": [
+        { "urdu": "آئین", "transliteration": "Aaeen", "translation": "Constitution" },
+        { "urdu": "قانون", "transliteration": "Qanoon", "translation": "Law" },
+        { "urdu": "ریاست", "transliteration": "Riyasat", "translation": "State" },
+        { "urdu": "جمہوریت", "transliteration": "Jamhuriyat", "translation": "Democracy" },
+        { "urdu": "حکومت", "transliteration": "Hukumat", "translation": "Government" }
+      ]
+    },
+    {
+      "name": "Medical Terminology",
+      "words": [
+        { "urdu": "دماغی", "transliteration": "Dimaghi", "translation": "Neurological" },
+        { "urdu": "امراض", "transliteration": "Amraz", "translation": "Diseases" },
+        { "urdu": "جراحی", "transliteration": "Jarahi", "translation": "Surgery" },
+        { "urdu": "علاج", "transliteration": "Ilaaj", "translation": "Treatment" },
+        { "urdu": "وائرس", "transliteration": "Virus", "translation": "Virus" }
+      ]
+    },
+    {
+      "name": "Economics & Finance",
+      "words": [
+        { "urdu": "معیشت", "transliteration": "Ma'eeshat", "translation": "Economy" },
+        { "urdu": "سرمایہ", "transliteration": "Sarmaya", "translation": "Capital" },
+        { "urdu": "مہنگائی", "transliteration": "Mehangai", "translation": "Inflation" },
+        { "urdu": "بجٹ", "transliteration": "Budget", "translation": "Budget" },
+        { "urdu": "قرضہ", "transliteration": "Qarza", "translation": "Loan" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+    "categories": [
+      {
+        "name": "Greetings",
+        "words": [
+          {
+            "urdu": "नमस्ते",
+            "transliteration": "Namaste",
+            "translation": "Hello"
+          },
+          {
+            "urdu": "अलविदा",
+            "transliteration": "Alvida",
+            "translation": "Goodbye"
+          },
+          {
+            "urdu": "धन्यवाद",
+            "transliteration": "Dhanyavaad",
+            "translation": "Thank you"
+          }
+        ]
+      },
+      {
+        "name": "Common Phrases",
+        "words": [
+          {
+            "urdu": "क्या हाल है?",
+            "transliteration": "Kya haal hai?",
+            "translation": "How are you?"
+          },
+          {
+            "urdu": "मैं ठीक हूँ",
+            "transliteration": "Main theek hoon",
+            "translation": "I am fine"
+          },
+          {
+            "urdu": "कृपया",
+            "transliteration": "Kripya",
+            "translation": "Please"
+          }
+        ]
+      }
+    ]
+  }
+  

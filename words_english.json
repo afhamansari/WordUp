@@ -1,0 +1,45 @@
+{
+    "categories": [
+      {
+        "name": "Greetings",
+        "words": [
+          {
+            "urdu": "Hello",
+            "transliteration": "Hello",
+            "translation": "Hello"
+          },
+          {
+            "urdu": "Goodbye",
+            "transliteration": "Goodbye",
+            "translation": "Goodbye"
+          },
+          {
+            "urdu": "Thank you",
+            "transliteration": "Thank you",
+            "translation": "Thank you"
+          }
+        ]
+      },
+      {
+        "name": "Common Phrases",
+        "words": [
+          {
+            "urdu": "How are you?",
+            "transliteration": "How are you?",
+            "translation": "How are you?"
+          },
+          {
+            "urdu": "I am fine",
+            "transliteration": "I am fine",
+            "translation": "I am fine"
+          },
+          {
+            "urdu": "Please",
+            "transliteration": "Please",
+            "translation": "Please"
+          }
+        ]
+      }
+    ]
+  }
+  

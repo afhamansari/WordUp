@@ -1,0 +1,45 @@
+{
+    "categories": [
+      {
+        "name": "Greetings",
+        "words": [
+          {
+            "urdu": "سلام",
+            "transliteration": "Salam",
+            "translation": "Hello"
+          },
+          {
+            "urdu": "خدا حافظ",
+            "transliteration": "Khuda Hafiz",
+            "translation": "Goodbye"
+          },
+          {
+            "urdu": "شکریہ",
+            "transliteration": "Shukriya",
+            "translation": "Thank you"
+          }
+        ]
+      },
+      {
+        "name": "Common Phrases",
+        "words": [
+          {
+            "urdu": "آپ کیسے ہیں؟",
+            "transliteration": "Aap kaise hain?",
+            "translation": "How are you?"
+          },
+          {
+            "urdu": "میں ٹھیک ہوں",
+            "transliteration": "Main theek hoon",
+            "translation": "I am fine"
+          },
+          {
+            "urdu": "براہ مہربانی",
+            "transliteration": "Barah meherbani",
+            "translation": "Please"
+          }
+        ]
+      }
+    ]
+  }
+  
